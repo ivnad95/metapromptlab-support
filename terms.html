@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service — MetaPromptLab</title>
+    <meta name="description" content="MetaPromptLab terms of service. Free and Pro subscription terms, intellectual property rights, and usage guidelines.">
+    <link rel="canonical" href="https://ivnad95.github.io/metapromptlab-support/terms">
+    <meta property="og:title" content="Terms of Service — MetaPromptLab">
+    <meta property="og:description" content="MetaPromptLab terms of service. Free and Pro subscription terms, intellectual property rights, and usage guidelines.">
+    <meta property="og:url" content="https://ivnad95.github.io/metapromptlab-support/terms">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Terms of Service — MetaPromptLab">
+    <meta name="twitter:description" content="MetaPromptLab terms of service. Free and Pro subscription terms, intellectual property rights, and usage guidelines.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.js" defer></script>
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #000000;
+            color: rgba(255, 255, 255, 1);
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* --- Header --- */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .wordmark {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .wordmark-icon {
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, #3B82F6, #6366F1, #8B5CF6);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .wordmark-icon i {
+            width: 18px;
+            height: 18px;
+            color: #ffffff;
+        }
+
+        .header-back {
+            font-size: 14px;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s ease;
+        }
+
+        .header-back:hover {
+            color: #3B82F6;
+        }
+
+        .header-back i {
+            width: 16px;
+            height: 16px;
+        }
+
+        /* --- Main Content --- */
+        .main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 120px 24px 80px;
+        }
+
+        .page-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 16px;
+            background: rgba(99, 102, 241, 0.1);
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 100px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #6366F1;
+            margin-bottom: 24px;
+        }
+
+        .page-badge i {
+            width: 14px;
+            height: 14px;
+        }
+
+        .page-title {
+            font-size: 36px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #ffffff 0%, rgba(255, 255, 255, 0.7) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .page-updated {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 40px;
+        }
+
+        /* --- Summary Card --- */
+        .summary-card {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 48px;
+        }
+
+        .summary-label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #6366F1;
+            margin-bottom: 12px;
+        }
+
+        .summary-text {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.7;
+        }
+
+        /* --- Sections --- */
+        .legal-section {
+            margin-bottom: 48px;
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.15));
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            color: #6366F1;
+            margin-bottom: 12px;
+        }
+
+        .section-heading {
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 16px;
+            color: #ffffff;
+        }
+
+        .section-body {
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.7;
+        }
+
+        .section-body p {
+            margin-bottom: 16px;
+        }
+
+        .section-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section-body ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 16px 0;
+        }
+
+        .section-body ul li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 8px;
+        }
+
+        .section-body ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 11px;
+            width: 6px;
+            height: 6px;
+            background: #6366F1;
+            border-radius: 50%;
+        }
+
+        .section-body strong {
+            color: rgba(255, 255, 255, 0.85);
+            font-weight: 600;
+        }
+
+        .section-body a {
+            color: #6366F1;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .section-body a:hover {
+            color: #8B5CF6;
+            text-decoration: underline;
+        }
+
+        .subsection-heading {
+            font-size: 18px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+            margin: 24px 0 12px;
+        }
+
+        .divider {
+            width: 100%;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.06);
+            margin: 0 0 48px 0;
+        }
+
+        /* --- Scroll to Top --- */
+        .scroll-top {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            width: 48px;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top:hover {
+            background: rgba(99, 102, 241, 0.15);
+            border-color: rgba(99, 102, 241, 0.3);
+        }
+
+        .scroll-top i {
+            width: 20px;
+            height: 20px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* --- Footer --- */
+        .footer {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 64px 24px 32px;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-brand-icon {
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, #3B82F6, #6366F1, #8B5CF6);
+            border-radius: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-brand-icon i {
+            width: 16px;
+            height: 16px;
+            color: #ffffff;
+        }
+
+        .footer-brand-desc {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.4);
+            line-height: 1.6;
+            max-width: 280px;
+        }
+
+        .footer-col-title {
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-links a:hover {
+            color: #6366F1;
+        }
+
+        .footer-download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #3B82F6, #6366F1);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .footer-download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(59, 130, 246, 0.3);
+        }
+
+        .footer-download-btn i {
+            width: 16px;
+            height: 16px;
+        }
+
+        .footer-bottom {
+            padding-top: 32px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer-copyright {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 24px;
+        }
+
+        .footer-bottom-links a {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.3);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-bottom-links a:hover {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* --- Responsive --- */
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 28px;
+            }
+
+            .section-heading {
+                font-size: 20px;
+            }
+
+            .summary-card {
+                padding: 24px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 32px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .scroll-top {
+                bottom: 20px;
+                right: 20px;
+                width: 44px;
+                height: 44px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .main {
+                padding: 100px 16px 60px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="wordmark">
+                <span class="wordmark-icon"><i data-lucide="sparkles"></i></span>
+                MetaPromptLab
+            </a>
+            <a href="index.html" class="header-back">
+                <i data-lucide="arrow-left"></i>
+                Back to Home
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="page-badge">
+            <i data-lucide="file-text"></i>
+            Terms of Service
+        </div>
+        <h1 class="page-title">Terms of Service</h1>
+        <p class="page-updated">Last Updated: March 16, 2026</p>
+
+        <!-- Summary Card -->
+        <div class="summary-card">
+            <div class="summary-label">Agreement Overview</div>
+            <p class="summary-text">
+                These Terms of Service govern your use of MetaPromptLab, an AI-powered prompt engineering application that runs entirely on your device using Apple Intelligence. By downloading or using the app, you agree to these terms. Please read them carefully.
+            </p>
+        </div>
+
+        <!-- Section 1 -->
+        <section class="legal-section">
+            <div class="section-number">1</div>
+            <h2 class="section-heading">Acceptance of Terms</h2>
+            <div class="section-body">
+                <p>By downloading, installing, or using MetaPromptLab ("the App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not download or use the App.</p>
+                <p>To use MetaPromptLab, you must:</p>
+                <ul>
+                    <li>Be at least 13 years of age (or the minimum age required in your jurisdiction).</li>
+                    <li>Have the legal capacity to enter into a binding agreement.</li>
+                    <li>Accept these Terms in full, without modification or reservation.</li>
+                </ul>
+                <p>If you are using the App on behalf of an organization, you represent and warrant that you have the authority to bind that organization to these Terms.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 2 -->
+        <section class="legal-section">
+            <div class="section-number">2</div>
+            <h2 class="section-heading">Service Description</h2>
+            <div class="section-body">
+                <p>MetaPromptLab is an AI-powered prompt engineering tool designed to transform simple user ideas into comprehensive, production-ready AI prompts. The App provides the following capabilities:</p>
+                <ul>
+                    <li><strong>20 Specialized AI Agents</strong> &mdash; A multi-agent pipeline that analyzes, expands, structures, and refines your prompt across 6 named stages: Analysis, Engineering, Building, Quality, Validation, and Assembly.</li>
+                    <li><strong>On-Device Processing</strong> &mdash; All AI processing is performed locally on your device using Apple Intelligence (Apple Foundation Models). No data is sent to external servers.</li>
+                    <li><strong>MetaPromptSpec Output</strong> &mdash; The final output is a structured prompt specification (MetaPromptSpec) optimized for use with large language models.</li>
+                    <li><strong>Quality Scoring</strong> &mdash; Each generated prompt receives a quality score based on multiple evaluation criteria.</li>
+                    <li><strong>Prompt Vault</strong> &mdash; A local storage system for saving, organizing, and managing your generated prompts.</li>
+                    <li><strong>Export Capabilities</strong> &mdash; Tools for copying, sharing, and exporting your generated prompts in various formats.</li>
+                </ul>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 3 -->
+        <section class="legal-section">
+            <div class="section-number">3</div>
+            <h2 class="section-heading">System Requirements</h2>
+            <div class="section-body">
+                <p>MetaPromptLab requires the following to function:</p>
+                <ul>
+                    <li><strong>Operating System:</strong> iOS 26 or later, or iPadOS 26 or later.</li>
+                    <li><strong>Hardware:</strong> An Apple Intelligence-capable iPhone or iPad.</li>
+                    <li><strong>Apple Intelligence:</strong> The Apple Intelligence feature must be enabled in your device's Settings. MetaPromptLab cannot function without Apple Intelligence enabled, as all AI processing depends on Apple Foundation Models.</li>
+                </ul>
+                <p>It is your responsibility to ensure that your device meets these requirements before purchasing a subscription. We are not responsible for the App's inability to function on devices that do not meet the minimum system requirements.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 4 -->
+        <section class="legal-section">
+            <div class="section-number">4</div>
+            <h2 class="section-heading">Free Tier and Subscriptions</h2>
+            <div class="section-body">
+                <h3 class="subsection-heading">(a) Free Tier</h3>
+                <p>MetaPromptLab offers a free tier with the following limitations:</p>
+                <ul>
+                    <li><strong>3 prompt generation runs per day.</strong> Each run through the prompt pipeline counts as one use.</li>
+                    <li>The daily counter resets at <strong>midnight local time</strong> on your device.</li>
+                    <li><strong>No account creation is required.</strong> The free tier is available immediately upon installation with no sign-up, email verification, or personal information required.</li>
+                </ul>
+
+                <h3 class="subsection-heading">(b) Pro Subscription</h3>
+                <p>MetaPromptLab Pro is available through the following subscription options:</p>
+                <ul>
+                    <li><strong>Monthly:</strong> £4.99 per month, billed monthly.</li>
+                    <li><strong>Yearly:</strong> £29.99 per year, billed annually.</li>
+                    <li><strong>Lifetime:</strong> £59.99 one-time purchase, granting permanent Pro access.</li>
+                </ul>
+
+                <h3 class="subsection-heading">(c) Pro Features</h3>
+                <p>The Pro subscription unlocks the following features:</p>
+                <ul>
+                    <li><strong>Unlimited Runs</strong> &mdash; No daily limit on prompt generation runs.</li>
+                    <li><strong>All Presets</strong> &mdash; Unlocks the full preset library and prompt comparison surfaces.</li>
+                    <li><strong>Export</strong> &mdash; Full export capabilities including copy, share, and file export in multiple formats.</li>
+                    <li><strong>Full Vault and History Access</strong> &mdash; Expanded local storage and retrieval features.</li>
+                    <li><strong>Unlimited Chat</strong> &mdash; Removes the free-tier daily chat cap.</li>
+                </ul>
+
+                <h3 class="subsection-heading">(d) Separate Blog Add-On</h3>
+                <p>The SEO Blog Generator is sold separately from every Free and Pro plan.</p>
+                <ul>
+                    <li><strong>Blog Generator Starter Pack:</strong> £24.99 one-time purchase.</li>
+                    <li><strong>Not included with Pro:</strong> Purchasing Pro does not unlock the Blog Generator.</li>
+                    <li><strong>Ownership:</strong> Once purchased, the add-on remains available on the same Apple ID.</li>
+                </ul>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 5 -->
+        <section class="legal-section">
+            <div class="section-number">5</div>
+            <h2 class="section-heading">Payment and Billing</h2>
+            <div class="section-body">
+                <ul>
+                    <li>All payments are processed by <strong>Apple through the App Store</strong>. MetaPromptLab does not directly collect, process, or store any payment information.</li>
+                    <li>Monthly and Yearly subscriptions <strong>automatically renew</strong> at the end of each billing period unless cancelled.</li>
+                    <li>To avoid being charged for the next billing period, you must cancel your subscription <strong>at least 24 hours before</strong> the current period ends.</li>
+                    <li>You can manage and cancel your subscription at any time through your device's Settings app under your Apple ID subscription management.</li>
+                    <li>The <strong>Lifetime</strong> purchase is a <strong>non-consumable in-app purchase</strong>. It is a one-time payment that grants permanent access to Pro features and does not require renewal.</li>
+                    <li>Prices shown above reflect the current UK storefront and may vary by region based on Apple's local pricing. Applicable taxes may apply based on your jurisdiction.</li>
+                </ul>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 6 -->
+        <section class="legal-section">
+            <div class="section-number">6</div>
+            <h2 class="section-heading">Refunds</h2>
+            <div class="section-body">
+                <p>All purchases and subscriptions are processed by Apple. Refund requests must be submitted directly to Apple through their official refund process:</p>
+                <ul>
+                    <li>Visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a> to request a refund from Apple.</li>
+                    <li>MetaPromptLab does not have the ability to process refunds directly, as all financial transactions are handled by Apple.</li>
+                    <li>Apple's refund policies and decisions are at Apple's sole discretion.</li>
+                </ul>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 7 -->
+        <section class="legal-section">
+            <div class="section-number">7</div>
+            <h2 class="section-heading">Intellectual Property</h2>
+            <div class="section-body">
+                <h3 class="subsection-heading">(a) Your Content</h3>
+                <p>You retain <strong>full ownership</strong> of all content you create using MetaPromptLab. This includes:</p>
+                <ul>
+                    <li>All input prompts and ideas you enter into the App.</li>
+                    <li>All generated MetaPromptSpec outputs and refined prompts.</li>
+                    <li>All exported content in any format.</li>
+                </ul>
+                <p>MetaPromptLab does not claim any ownership, license, or rights to your input or output content. Because all processing occurs on-device, we never have access to your content in the first place.</p>
+
+                <h3 class="subsection-heading">(b) App Intellectual Property</h3>
+                <p>MetaPromptLab and all associated intellectual property, including but not limited to the App's source code, design, user interface, graphics, icons, logos, agent pipeline architecture, and MetaPromptSpec format, are the exclusive property of MetaPromptLab and are protected by copyright, trademark, and other intellectual property laws.</p>
+
+                <h3 class="subsection-heading">(c) Feedback</h3>
+                <p>If you provide feedback, suggestions, or ideas regarding MetaPromptLab ("Feedback"), you grant us a non-exclusive, worldwide, royalty-free, irrevocable, perpetual license to use, modify, and incorporate such Feedback into our products and services without any obligation to you.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 8 -->
+        <section class="legal-section">
+            <div class="section-number">8</div>
+            <h2 class="section-heading">Acceptable Use</h2>
+            <div class="section-body">
+                <p>You agree not to use MetaPromptLab for any of the following purposes:</p>
+                <ul>
+                    <li><strong>Illegal Content</strong> &mdash; Generating prompts intended to produce illegal, harmful, or dangerous content.</li>
+                    <li><strong>Reverse Engineering</strong> &mdash; Attempting to reverse engineer, decompile, disassemble, or otherwise extract the source code or internal workings of the App, its agent pipeline, or the MetaPromptSpec format.</li>
+                    <li><strong>Circumventing Limits</strong> &mdash; Attempting to bypass, circumvent, or manipulate the free tier usage limits, subscription validation, or any other technical restrictions within the App.</li>
+                    <li><strong>Automated Access</strong> &mdash; Using bots, scripts, scrapers, or other automated means to interact with the App.</li>
+                    <li><strong>Redistribution</strong> &mdash; Redistributing, sublicensing, or reselling the App or any of its components without our express written permission.</li>
+                    <li><strong>Misrepresentation</strong> &mdash; Misrepresenting the source of outputs generated by MetaPromptLab or claiming that the App's technology is your own.</li>
+                    <li><strong>Interference</strong> &mdash; Attempting to interfere with, disrupt, or compromise the integrity or performance of the App.</li>
+                </ul>
+                <p>Violation of these terms may result in the termination of your access to the App and its features.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 9 -->
+        <section class="legal-section">
+            <div class="section-number">9</div>
+            <h2 class="section-heading">Disclaimer of Warranties</h2>
+            <div class="section-body">
+                <p><strong>METAPROMPTLAB IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY.</strong></p>
+                <p>To the fullest extent permitted by applicable law, we disclaim all warranties, including but not limited to:</p>
+                <ul>
+                    <li><strong>Implied warranties</strong> of merchantability, fitness for a particular purpose, and non-infringement.</li>
+                    <li><strong>Accuracy</strong> &mdash; We do not guarantee that the AI-generated outputs will be accurate, complete, useful, or suitable for any particular purpose.</li>
+                    <li><strong>Availability</strong> &mdash; We do not guarantee uninterrupted or error-free operation of the App.</li>
+                    <li><strong>Results</strong> &mdash; We do not guarantee any specific results from the use of the App's 20-agent pipeline or any other feature.</li>
+                </ul>
+                <p>You acknowledge that AI-generated content may contain errors, inaccuracies, or biases, and you are solely responsible for reviewing and validating any output before using it for any purpose.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 10 -->
+        <section class="legal-section">
+            <div class="section-number">10</div>
+            <h2 class="section-heading">Limitation of Liability</h2>
+            <div class="section-body">
+                <p>To the fullest extent permitted by applicable law:</p>
+                <ul>
+                    <li><strong>Our total aggregate liability</strong> to you for any and all claims arising out of or related to these Terms or your use of MetaPromptLab shall not exceed the greater of <strong>$30.00 (thirty United States Dollars)</strong> or <strong>the total amount you have paid for MetaPromptLab subscriptions in the 12 months preceding the claim</strong>.</li>
+                    <li><strong>In no event</strong> shall we be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, business opportunities, or goodwill, regardless of the cause of action or the theory of liability, even if we have been advised of the possibility of such damages.</li>
+                </ul>
+                <p>Some jurisdictions do not allow the exclusion or limitation of certain damages. In such jurisdictions, our liability shall be limited to the maximum extent permitted by law.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 11 -->
+        <section class="legal-section">
+            <div class="section-number">11</div>
+            <h2 class="section-heading">Apple Intelligence Dependency</h2>
+            <div class="section-body">
+                <p>MetaPromptLab depends entirely on Apple Intelligence and Apple Foundation Models for its AI processing capabilities. You acknowledge and agree that:</p>
+                <ul>
+                    <li><strong>Apple controls</strong> the availability, capabilities, performance, and future direction of Apple Intelligence. We have no control over Apple's decisions regarding this technology.</li>
+                    <li>If Apple modifies, limits, or discontinues Apple Intelligence or Apple Foundation Models, MetaPromptLab's functionality may be affected, reduced, or rendered inoperable.</li>
+                    <li>We are <strong>not responsible</strong> for any changes to Apple Intelligence that affect the App's functionality, including changes to AI model quality, processing speed, or availability.</li>
+                    <li>We will make commercially reasonable efforts to adapt the App to any changes in the Apple Intelligence platform, but we cannot guarantee continued functionality in all scenarios.</li>
+                </ul>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 12 -->
+        <section class="legal-section">
+            <div class="section-number">12</div>
+            <h2 class="section-heading">App Updates and Changes</h2>
+            <div class="section-body">
+                <p>We reserve the right to modify, update, or discontinue any features or aspects of MetaPromptLab at any time, with or without notice. This includes but is not limited to:</p>
+                <ul>
+                    <li>Adding, modifying, or removing agents from the processing pipeline.</li>
+                    <li>Changing the structure, format, or content of the MetaPromptSpec output.</li>
+                    <li>Modifying the user interface, design, or user experience.</li>
+                    <li>Adjusting free tier limitations or Pro feature offerings.</li>
+                    <li>Updating pricing for new subscribers (existing subscription terms will be honored for the current billing period).</li>
+                </ul>
+                <p>We will make reasonable efforts to communicate significant changes through app update notes or in-app notifications. Continued use of the App after changes have been made constitutes your acceptance of those changes.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 13 -->
+        <section class="legal-section">
+            <div class="section-number">13</div>
+            <h2 class="section-heading">Termination</h2>
+            <div class="section-body">
+                <p><strong>By You:</strong> You may terminate your use of MetaPromptLab at any time by deleting the App from your device. If you have an active subscription, you should cancel it through your Apple ID subscription settings before deleting the App to avoid future charges.</p>
+                <p><strong>By Us:</strong> We reserve the right to suspend or terminate your access to MetaPromptLab's features, including Pro subscription benefits, if we determine in our sole discretion that you have violated these Terms. Because MetaPromptLab operates primarily on-device, termination actions may include revoking subscription entitlements through Apple's StoreKit.</p>
+                <p>Upon termination, your locally stored data remains on your device until you delete the App. We have no ability to remotely access or delete your local data.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 14 -->
+        <section class="legal-section">
+            <div class="section-number">14</div>
+            <h2 class="section-heading">Governing Law</h2>
+            <div class="section-body">
+                <p>These Terms shall be governed by and construed in accordance with the laws of the <strong>England and Wales, United Kingdom</strong>, without regard to its conflict of law principles.</p>
+                <p><strong>Binding Arbitration:</strong> Any dispute, controversy, or claim arising out of or relating to these Terms or the use of MetaPromptLab shall be resolved through <strong>the exclusive jurisdiction</strong> of the courts of London, United Kingdom.</p>
+                <p><strong>Class Action Waiver:</strong> You agree that any dispute resolution proceedings will be conducted only on an individual basis and <strong>not in a class, consolidated, or representative action</strong>. You waive any right to participate in a class action lawsuit or class-wide arbitration against MetaPromptLab.</p>
+                <p><strong>Exception:</strong> Either party may seek injunctive or other equitable relief in any court of competent jurisdiction to prevent the actual or threatened infringement or misappropriation of intellectual property rights.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 15 -->
+        <section class="legal-section">
+            <div class="section-number">15</div>
+            <h2 class="section-heading">Severability</h2>
+            <div class="section-body">
+                <p>If any provision of these Terms is found to be unenforceable or invalid by a court of competent jurisdiction, that provision shall be modified to the minimum extent necessary to make it enforceable, and the remaining provisions of these Terms shall continue in full force and effect.</p>
+                <p>The failure of either party to enforce any right or provision of these Terms shall not constitute a waiver of such right or provision.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 16 -->
+        <section class="legal-section">
+            <div class="section-number">16</div>
+            <h2 class="section-heading">Entire Agreement</h2>
+            <div class="section-body">
+                <p>These Terms of Service, together with our <a href="privacy.html">Privacy Policy</a>, constitute the entire agreement between you and MetaPromptLab regarding your use of the App. These Terms supersede all prior or contemporaneous communications, proposals, and agreements, whether oral or written, between you and MetaPromptLab with respect to the App.</p>
+                <p>No amendment to these Terms shall be effective unless made in writing by MetaPromptLab and published through the App or our website.</p>
+            </div>
+        </section>
+        <div class="divider"></div>
+
+        <!-- Section 17 -->
+        <section class="legal-section">
+            <div class="section-number">17</div>
+            <h2 class="section-heading">Contact Us</h2>
+            <div class="section-body">
+                <p>If you have any questions, concerns, or feedback regarding these Terms of Service, please contact us:</p>
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:info@hubseo.dev">info@hubseo.dev</a></li>
+                    <li><strong>Website:</strong> <a href="https://ivnad95.github.io/metapromptlab-support" target="_blank" rel="noopener noreferrer">https://ivnad95.github.io/metapromptlab-support</a></li>
+                </ul>
+                <p>We will respond to all inquiries within 30 days.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand-name">
+                        <span class="footer-brand-icon"><i data-lucide="sparkles"></i></span>
+                        MetaPromptLab
+                    </div>
+                    <p class="footer-brand-desc">AI-powered prompt engineering with 20 specialized agents. Everything runs on-device with Apple Intelligence.</p>
+                </div>
+                <div>
+                    <div class="footer-col-title">Product</div>
+                    <ul class="footer-links">
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#how">How It Works</a></li>
+                        <li><a href="index.html#pricing">Pricing</a></li>
+                        <li><a href="support.html">Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-col-title">Legal</div>
+                    <ul class="footer-links">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="footer-col-title">Download</div>
+                    <a href="https://apps.apple.com/app/id6760596619" class="footer-download-btn">
+                        <i data-lucide="download"></i>
+                        App Store
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="footer-copyright">&copy; 2026 MetaPromptLab. All rights reserved.</span>
+                <div class="footer-bottom-links">
+                    <a href="privacy.html">Privacy</a>
+                    <a href="terms.html">Terms</a>
+                    <a href="support.html">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Scroll to top button
+        const scrollTopBtn = document.getElementById('scrollTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 400) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

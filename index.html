@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MetaPromptLab — Private Prompt Engineering For iPhone &amp; iPad</title>
+<meta name="description" content="Turn rough ideas into structured prompts on iPhone and iPad. Up to 20 on-device agents with Apple Intelligence. Start with 3 free runs daily.">
+<meta name="keywords" content="meta-prompt, prompt engineering, AI, Apple Intelligence, on-device AI, iOS app, prompt generator, LLM prompts, system prompts">
+<link rel="canonical" href="https://ivnad95.github.io/metapromptlab-support/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MetaPromptLab — Private Prompt Engineering For iPhone &amp; iPad">
+<meta property="og:description" content="Turn rough ideas into structured prompts on iPhone and iPad. Up to 20 on-device agents with Apple Intelligence. Start with 3 free runs daily.">
+<meta property="og:url" content="https://ivnad95.github.io/metapromptlab-support/">
+<meta property="og:image" content="https://ivnad95.github.io/metapromptlab-support/og-image.png">
+<meta property="og:site_name" content="MetaPromptLab">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MetaPromptLab — Private Prompt Engineering For iPhone &amp; iPad">
+<meta name="twitter:description" content="Turn rough ideas into structured prompts on iPhone and iPad. Up to 20 on-device agents with Apple Intelligence. Start with 3 free runs daily.">
+<meta name="twitter:image" content="https://ivnad95.github.io/metapromptlab-support/og-image.png">
+<meta name="theme-color" content="#06070b">
+<meta name="apple-itunes-app" content="app-id=6760596619">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@0.460.0" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "MetaPromptLab",
+  "description": "Turn rough ideas into structured prompts on iPhone and iPad. Up to 20 on-device agents with Apple Intelligence. Start with 3 free runs daily.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "iOS 26+, iPadOS 26+"
+}
+</script>
+<style>
+/* ═══════════════════════════════════════════
+   LIQUID GLASS COSMOS — MetaPromptLab
+   ═══════════════════════════════════════════ */
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --glass: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-hover: rgba(255, 255, 255, 0.07);
+  --glow-blue: #7eb4ff;
+  --glow-violet: #a78bfa;
+  --glow-rose: #c084fc;
+  --glow-ice: #bae6fd;
+  --text-primary: #f0f0f5;
+  --text-secondary: rgba(255, 255, 255, 0.55);
+  --text-tertiary: rgba(255, 255, 255, 0.3);
+  --surface: #06070b;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 12px;
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--surface);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.mono { font-family: 'JetBrains Mono', monospace; }
+
+/* ── Animations ── */
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pulse-soft { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+@keyframes orbit { from { transform: rotate(0deg) translateX(180px) rotate(0deg); } to { transform: rotate(360deg) translateX(180px) rotate(-360deg); } }
+@keyframes orbit-reverse { from { transform: rotate(0deg) translateX(140px) rotate(0deg); } to { transform: rotate(-360deg) translateX(140px) rotate(360deg); } }
+@keyframes glow-breathe { 0%, 100% { filter: blur(80px) brightness(0.7); } 50% { filter: blur(100px) brightness(1); } }
+
+.animate-on-scroll { opacity: 0; transform: translateY(28px); transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+.animate-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  .animate-on-scroll { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* ── Glass card component ── */
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  transition: border-color 0.3s, background 0.3s, transform 0.3s;
+}
+.glass:hover {
+  border-color: rgba(255,255,255,0.14);
+  background: var(--glass-hover);
+  transform: translateY(-2px);
+}
+
+/* ── Navigation ── */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 14px 0;
+  transition: background 0.3s, backdrop-filter 0.3s;
+}
+.nav.scrolled {
+  background: rgba(6, 7, 11, 0.85);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
+}
+.nav-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 1140px; margin: 0 auto; padding: 0 24px;
+}
+.nav-brand {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 18px; font-weight: 700; letter-spacing: -0.3px;
+  min-height: 44px;
+}
+.nav-brand img { width: 36px; height: 36px; border-radius: 10px; }
+.nav-links { display: flex; align-items: center; gap: 24px; list-style: none; }
+.nav-links a {
+  font-size: 14px; font-weight: 500; color: var(--text-secondary);
+  transition: color 0.2s;
+  display: inline-flex; align-items: center;
+  min-height: 44px; padding: 0 4px;
+}
+.nav-links a:hover { color: var(--text-primary); }
+.nav-cta {
+  font-size: 13px; font-weight: 600; padding: 12px 22px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--glow-blue), var(--glow-violet));
+  color: #000; transition: transform 0.2s, box-shadow 0.2s;
+  min-height: 44px;
+}
+.nav-cta:hover { transform: translateY(-1px); box-shadow: 0 6px 24px rgba(126, 180, 255, 0.25); }
+.nav-mobile-toggle {
+  display: none; background: none; border: none; color: #fff; cursor: pointer;
+  min-width: 44px; min-height: 44px;
+  align-items: center; justify-content: center;
+}
+/* Kill native font cascade leaks from form controls */
+button, input, select, textarea { font-family: inherit; }
+
+@media (max-width: 1023px) {
+  .nav-links { display: none; }
+  .nav-mobile-toggle { display: flex; }
+  .nav-links.open {
+    display: flex; flex-direction: column; position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: rgba(6, 7, 11, 0.96); backdrop-filter: blur(24px);
+    padding: 24px; gap: 20px;
+    border-bottom: 1px solid var(--glass-border);
+  }
+}
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+  min-height: 100vh;          /* fallback */
+  min-height: 100svh;          /* mobile-safe viewport on notched devices */
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.hero-cosmos {
+  position: absolute; inset: 0; z-index: 0;
+}
+
+/* Ambient glow orbs */
+.hero-cosmos::before {
+  content: ''; position: absolute;
+  width: 600px; height: 600px;
+  top: 10%; left: 15%;
+  background: radial-gradient(circle, rgba(126, 180, 255, 0.12), transparent 65%);
+  animation: glow-breathe 8s ease infinite;
+}
+.hero-cosmos::after {
+  content: ''; position: absolute;
+  width: 500px; height: 500px;
+  bottom: 10%; right: 10%;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.1), transparent 65%);
+  animation: glow-breathe 10s ease 3s infinite;
+}
+
+/* Subtle noise texture */
+.hero-noise {
+  position: absolute; inset: 0; z-index: 1; opacity: 0.025; pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  text-align: center; max-width: 780px;
+  padding: 140px 24px 80px;
+}
+
+/* Logo with orbital particles */
+.hero-logo-wrap {
+  position: relative; width: 180px; height: 180px;
+  margin: 0 auto 40px;
+}
+.hero-logo-wrap img {
+  width: 180px; height: 180px; border-radius: 40px;
+  animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 0 60px rgba(126, 180, 255, 0.2)) drop-shadow(0 0 120px rgba(167, 139, 250, 0.1));
+}
+.hero-orbit-dot {
+  position: absolute; top: 50%; left: 50%;
+  width: 6px; height: 6px; border-radius: 50%;
+  margin: -3px 0 0 -3px;
+}
+.hero-orbit-dot:nth-child(2) {
+  background: var(--glow-blue); box-shadow: 0 0 12px var(--glow-blue);
+  animation: orbit 12s linear infinite;
+}
+.hero-orbit-dot:nth-child(3) {
+  background: var(--glow-violet); box-shadow: 0 0 12px var(--glow-violet);
+  animation: orbit-reverse 16s linear infinite;
+}
+.hero-orbit-dot:nth-child(4) {
+  background: var(--glow-ice); box-shadow: 0 0 10px var(--glow-ice);
+  animation: orbit 20s linear 4s infinite;
+}
+
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 18px; border-radius: 100px;
+  background: rgba(126, 180, 255, 0.08);
+  border: 1px solid rgba(126, 180, 255, 0.18);
+  font-size: 11px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--glow-blue);
+  margin-bottom: 28px;
+  animation: fade-in 0.6s ease both;
+}
+.hero-badge-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--glow-blue);
+  animation: pulse-soft 2.5s ease infinite;
+}
+
+.hero h1 {
+  font-size: 60px; font-weight: 800; line-height: 1.05;
+  letter-spacing: -3px; margin-bottom: 24px;
+  animation: fade-up 0.7s ease 0.15s both;
+  background: linear-gradient(165deg, #fff 0%, rgba(255,255,255,0.75) 50%, var(--glow-blue) 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+
+.hero-sub {
+  font-size: 18px; font-weight: 400; line-height: 1.75;
+  color: var(--text-secondary); max-width: 560px;
+  margin: 0 auto 40px;
+  animation: fade-up 0.7s ease 0.3s both;
+}
+
+.hero-actions {
+  display: flex; align-items: center; justify-content: center;
+  gap: 14px; flex-wrap: wrap;
+  animation: fade-up 0.7s ease 0.45s both;
+}
+
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 15px 30px; border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, var(--glow-blue), var(--glow-violet));
+  color: #000; font-size: 15px; font-weight: 600; font-family: inherit;
+  border: none; cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(126, 180, 255, 0.3);
+}
+.btn-primary svg { width: 18px; height: 18px; }
+
+.btn-glass {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 15px 30px; border-radius: var(--radius-sm);
+  background: var(--glass); backdrop-filter: blur(12px);
+  color: var(--text-primary); font-size: 15px; font-weight: 500; font-family: inherit;
+  border: 1px solid var(--glass-border); cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.btn-glass:hover {
+  border-color: rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.06);
+}
+
+.hero-trust {
+  margin-top: 36px; font-size: 12px; color: var(--text-tertiary);
+  animation: fade-up 0.7s ease 0.6s both;
+  display: flex; align-items: center; justify-content: center; gap: 18px;
+}
+.hero-trust span { display: flex; align-items: center; gap: 5px; }
+
+@media (max-width: 639px) {
+  .hero h1 { font-size: 38px; letter-spacing: -1.5px; }
+  .hero-sub { font-size: 16px; }
+  .hero-actions { flex-direction: column; width: 100%; }
+  .btn-primary, .btn-glass { width: 100%; justify-content: center; }
+  .hero-logo-wrap { width: 140px; height: 140px; }
+  .hero-logo-wrap img { width: 140px; height: 140px; border-radius: 32px; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .hero h1 { font-size: 50px; }
+}
+
+/* ── Section common ── */
+.section { padding: 120px 0; position: relative; }
+.section-header { text-align: center; margin-bottom: 64px; }
+.section-header h2 {
+  font-size: 42px; font-weight: 700; letter-spacing: -1.8px;
+  margin-bottom: 16px;
+}
+.section-header p { font-size: 17px; color: var(--text-secondary); max-width: 520px; margin: 0 auto; }
+
+@media (max-width: 639px) {
+  .section { padding: 80px 0; }
+  .section-header h2 { font-size: 30px; letter-spacing: -1px; }
+  .section-header p { font-size: 15px; }
+}
+
+/* ── How It Works ── */
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+
+.step {
+  text-align: center; padding: 40px 28px;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  transition: border-color 0.3s, transform 0.3s;
+}
+.step:hover { border-color: rgba(255,255,255,0.12); transform: translateY(-3px); }
+
+.step-number {
+  width: 56px; height: 56px; border-radius: 16px;
+  background: linear-gradient(135deg, rgba(126,180,255,0.12), rgba(167,139,250,0.08));
+  border: 1px solid rgba(126,180,255,0.15);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px; color: var(--glow-blue);
+  font-weight: 700; font-size: 18px;
+}
+
+.step h3 { font-size: 19px; font-weight: 700; margin-bottom: 10px; letter-spacing: -0.3px; }
+.step p { font-size: 14px; color: var(--text-secondary); line-height: 1.7; }
+
+@media (max-width: 639px) { .steps { grid-template-columns: 1fr; } }
+
+/* ── Features ── */
+.features-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
+.feature-card {
+  padding: 32px 28px;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  transition: border-color 0.3s, background 0.3s, transform 0.3s;
+}
+.feature-card:hover {
+  border-color: rgba(255,255,255,0.12);
+  background: var(--glass-hover);
+  transform: translateY(-2px);
+}
+
+.feature-icon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px;
+}
+.feature-icon.blue   { background: rgba(126,180,255,0.1); color: var(--glow-blue); }
+.feature-icon.violet  { background: rgba(167,139,250,0.1); color: var(--glow-violet); }
+.feature-icon.rose   { background: rgba(192,132,252,0.1); color: var(--glow-rose); }
+.feature-icon.ice    { background: rgba(186,230,253,0.1); color: var(--glow-ice); }
+.feature-icon.green  { background: rgba(52,211,153,0.1);  color: #34d399; }
+.feature-icon.amber  { background: rgba(251,191,36,0.1);  color: #fbbf24; }
+
+.feature-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; letter-spacing: -0.2px; }
+.feature-card p { font-size: 14px; color: var(--text-secondary); line-height: 1.7; }
+
+@media (max-width: 639px) { .features-grid { grid-template-columns: 1fr; } }
+
+/* ── Pipeline ── */
+.pipeline-section { background: rgba(0,0,0,0.3); }
+
+.pipeline-phases { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin-bottom: 48px; }
+
+.phase-card {
+  padding: 20px 16px; text-align: center;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+}
+.phase-card h4 {
+  font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.phase-card.analyze h4 { color: var(--glow-blue); }
+.phase-card.engineer h4 { color: var(--glow-violet); }
+.phase-card.build h4 { color: var(--glow-rose); }
+.phase-card.quality h4 { color: #34d399; }
+.phase-card.validation h4 { color: #34d399; }
+.phase-card.assembly h4 { color: var(--glow-ice); }
+
+.phase-agents { font-size: 12px; color: var(--text-tertiary); line-height: 1.6; }
+
+.pipeline-stat-row {
+  display: flex; justify-content: center; gap: 48px; flex-wrap: wrap;
+}
+.pipeline-stat { text-align: center; }
+.pipeline-stat .mono {
+  font-size: 32px; font-weight: 700; letter-spacing: -1px;
+  background: linear-gradient(135deg, var(--glow-blue), var(--glow-violet));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.pipeline-stat p { font-size: 13px; color: var(--text-tertiary); margin-top: 4px; }
+
+@media (max-width: 1023px) { .pipeline-phases { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 639px) {
+  .pipeline-phases { grid-template-columns: 1fr; }
+  .pipeline-stat-row { gap: 32px; }
+}
+
+/* ── Pricing ── */
+.pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 900px; margin: 0 auto; }
+.pricing-note {
+  max-width: 900px; margin: 20px auto 0; padding: 18px 20px;
+  background: rgba(255, 255, 255, 0.04); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md); color: var(--text-secondary); font-size: 14px;
+  line-height: 1.7;
+}
+.pricing-note strong { color: var(--text-primary); }
+
+.price-card {
+  padding: 36px 28px; text-align: center;
+  background: var(--glass); border: 1px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  transition: border-color 0.3s, transform 0.3s;
+}
+.price-card:hover { border-color: rgba(255,255,255,0.12); transform: translateY(-2px); }
+
+.price-card.featured {
+  border-color: rgba(126,180,255,0.3);
+  background: rgba(126,180,255,0.05);
+  position: relative;
+}
+.price-card.featured::before {
+  content: 'MOST POPULAR';
+  position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+  padding: 4px 16px; border-radius: 100px;
+  background: linear-gradient(135deg, var(--glow-blue), var(--glow-violet));
+  color: #000; font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+
+.price-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+.price-amount {
+  font-size: 40px; font-weight: 800; letter-spacing: -2px;
+  margin-bottom: 4px;
+}
+.price-period { font-size: 13px; color: var(--text-tertiary); margin-bottom: 24px; }
+
+.price-features { list-style: none; text-align: left; margin-bottom: 28px; }
+.price-features li {
+  font-size: 14px; color: var(--text-secondary); padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  display: flex; align-items: center; gap: 10px;
+}
+.price-features li i { color: var(--glow-blue); flex-shrink: 0; }
+
+.price-btn {
+  display: block; width: 100%; padding: 13px 0; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 600; font-family: inherit;
+  border: 1px solid var(--glass-border); background: var(--glass);
+  color: var(--text-primary); cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+.price-btn:hover { border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.06); }
+.price-btn.featured-btn {
+  background: linear-gradient(135deg, var(--glow-blue), var(--glow-violet));
+  color: #000; border: none;
+}
+.price-btn.featured-btn:hover { box-shadow: 0 6px 24px rgba(126,180,255,0.25); }
+
+@media (max-width: 639px) { .pricing-grid { grid-template-columns: 1fr; } }
+
+/* ── FAQ ── */
+.faq-list { max-width: 720px; margin: 0 auto; }
+.faq-item {
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 24px 0;
+}
+.faq-question {
+  width: 100%; background: none; border: none; color: var(--text-primary);
+  font-size: 16px; font-weight: 600; font-family: inherit;
+  text-align: left; cursor: pointer; display: flex;
+  justify-content: space-between; align-items: center; gap: 16px;
+  padding: 12px 0; min-height: 44px;
+}
+.faq-question i { flex-shrink: 0; color: var(--text-tertiary); transition: transform 0.3s; }
+.faq-item.open .faq-question i { transform: rotate(45deg); }
+.faq-answer {
+  max-height: 0; overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.22, 1, 0.36, 1), padding 0.35s;
+  font-size: 14px; color: var(--text-secondary); line-height: 1.8;
+}
+.faq-item.open .faq-answer { max-height: 300px; padding-top: 16px; }
+
+/* ── Footer ── */
+.footer {
+  padding: 60px 0 40px;
+  border-top: 1px solid var(--glass-border);
+}
+.footer-inner {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 20px;
+}
+.footer-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+.footer-brand img { width: 28px; height: 28px; border-radius: 8px; }
+.footer-links { display: flex; gap: 16px; }
+.footer-links a {
+  font-size: 13px; color: var(--text-tertiary); transition: color 0.2s;
+  display: inline-flex; align-items: center;
+  min-height: 44px; padding: 0 8px;
+}
+.footer-links a:hover { color: var(--text-secondary); }
+.footer-copy { width: 100%; text-align: center; margin-top: 20px; font-size: 12px; color: var(--text-tertiary); }
+
+@media (max-width: 639px) {
+  .footer-inner { flex-direction: column; text-align: center; }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- ─── Navigation ─── -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">
+      <img src="logo.png" alt="MetaPromptLab" width="36" height="36">
+      MetaPromptLab
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#pipeline">Pipeline</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="https://apps.apple.com/app/id6760596619" class="nav-cta">Download</a></li>
+    </ul>
+    <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu">
+      <i data-lucide="menu" width="22" height="22"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- ─── Hero ─── -->
+<section class="hero">
+  <div class="hero-cosmos"></div>
+  <div class="hero-noise"></div>
+
+  <div class="hero-content">
+    <div class="hero-logo-wrap">
+      <img src="logo.png" alt="MetaPromptLab — Liquid Glass Neural Network" width="180" height="180">
+      <span class="hero-orbit-dot"></span>
+      <span class="hero-orbit-dot"></span>
+      <span class="hero-orbit-dot"></span>
+    </div>
+
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Powered by Apple Intelligence
+    </div>
+
+    <h1>Turn any idea into a<br>production&#8209;ready prompt</h1>
+
+    <p class="hero-sub">
+      Turn a rough idea into a structured prompt you can copy and use. Up to 20 on-device agents help define the role, instructions, and output format on iPhone and iPad.
+    </p>
+
+    <div class="hero-actions">
+      <a href="https://apps.apple.com/app/id6760596619" class="btn-primary">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 21.99 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.1 21.99C7.79 22.03 6.8 20.68 5.96 19.47C4.25 16.97 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z"/></svg>
+        Download for iOS
+      </a>
+      <a href="#how" class="btn-glass">See how it works</a>
+    </div>
+
+    <div class="hero-trust">
+      <span><i data-lucide="shield-check" width="14" height="14"></i> On-device generation</span>
+      <span><i data-lucide="lock" width="14" height="14"></i> No account to start</span>
+      <span><i data-lucide="zap" width="14" height="14"></i> 3 free runs daily</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── How It Works ─── -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <h2>Three steps. One tap.</h2>
+      <p>Describe what you need, tap Enhance Prompt, then copy your Prompt Pack.</p>
+    </div>
+    <div class="steps">
+      <div class="step glass animate-on-scroll">
+        <div class="step-number">1</div>
+        <h3>Describe your goal</h3>
+        <p>Type what you want the AI to do — a code reviewer, a blog writer, a data analyst — anything.</p>
+      </div>
+      <div class="step glass animate-on-scroll">
+        <div class="step-number">2</div>
+        <h3>Watch 6 stages unfold</h3>
+        <p>A live timeline shows your prompt moving through Analysis, Engineering, Building, Quality, Validation, and Assembly. Free uses 8 agents; Pro unlocks all 20.</p>
+      </div>
+      <div class="step glass animate-on-scroll">
+        <div class="step-number">3</div>
+        <h3>Copy your Prompt Pack</h3>
+        <p>Get a complete system prompt, developer instructions, operating rules, and evaluation criteria — ready to paste.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Features ─── -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <h2>Everything you need</h2>
+      <p>A full prompt engineering toolkit for iPhone and iPad, powered by Apple Intelligence.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card glass animate-on-scroll">
+        <div class="feature-icon blue"><i data-lucide="cpu" width="20" height="20"></i></div>
+        <h3>On-Device AI</h3>
+        <p>Prompt generation runs on your device with Apple Intelligence. Optional iCloud sync and sharing are separate from generation. Blog research uses online sources.</p>
+      </div>
+      <div class="feature-card glass animate-on-scroll">
+        <div class="feature-icon violet"><i data-lucide="layers" width="20" height="20"></i></div>
+        <h3>Up to 20 on-device agents</h3>
+        <p>Free includes 8 agents. Pro unlocks all 20 specialists, from intent analysis to accuracy grounding.</p>
+      </div>
+      <div class="feature-card glass animate-on-scroll">
+        <div class="feature-icon rose"><i data-lucide="file-text" width="20" height="20"></i></div>
+        <h3>Complete Prompt Pack</h3>
+        <p>System prompt, developer instructions, operating rules, few-shot examples, and evaluation criteria in one export.</p>
+      </div>
+      <div class="feature-card glass animate-on-scroll">
+        <div class="feature-icon green"><i data-lucide="bar-chart-3" width="20" height="20"></i></div>
+        <h3>Quality Scoring</h3>
+        <p>Review structural feedback across 9 scoring dimensions and 13 quality gates. These checks help you revise; they do not guarantee factual accuracy.</p>
+      </div>
+      <div class="feature-card glass animate-on-scroll">
+        <div class="feature-icon ice"><i data-lucide="message-square" width="20" height="20"></i></div>
+        <h3>AI Chat Assistant</h3>
+        <p>Refine prompts through conversation. Ask questions about prompt engineering techniques and best practices.</p>
+      </div>
+      <div class="feature-card glass animate-on-scroll">
+        <div class="feature-icon amber"><i data-lucide="archive" width="20" height="20"></i></div>
+        <h3>Prompt Vault</h3>
+        <p>Revisit, compare, and share saved Prompt Packs. Free includes starter Vault and History access; Pro unlocks full access.</p>
+      </div>
+      <div class="feature-card glass animate-on-scroll">
+        <div class="feature-icon violet"><i data-lucide="sparkles" width="20" height="20"></i></div>
+        <h3>Presets &amp; Comparisons</h3>
+        <p>Start from curated presets, unlock the full preset library with Pro, and compare your original prompt against the improved Prompt Pack output.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Pipeline ─── -->
+<section class="section pipeline-section" id="pipeline">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <h2>Inside the full Pro pipeline</h2>
+      <p>Each specialist handles one dimension of prompt quality, grouped into 6 named stages visible in the app.</p>
+    </div>
+    <div class="pipeline-phases animate-on-scroll">
+      <div class="phase-card analyze">
+        <h4>Analyze</h4>
+        <p class="phase-agents">Intent Analysis<br>Entity Extraction<br>Tone Identification<br>Structure Optimization</p>
+      </div>
+      <div class="phase-card engineer">
+        <h4>Engineer</h4>
+        <p class="phase-agents">Persona Design<br>Context Layering<br>Model Comprehension<br>Few-Shot Injection</p>
+      </div>
+      <div class="phase-card build">
+        <h4>Build</h4>
+        <p class="phase-agents">Constraint Builder<br>Output Schema<br>CoT Architecture</p>
+      </div>
+      <div class="phase-card quality">
+        <h4>Quality</h4>
+        <p class="phase-agents">Coherence Check<br>Redundancy Eliminator<br>Edge Case Handler<br>Accuracy Grounding</p>
+      </div>
+      <div class="phase-card validation">
+        <h4>Validation</h4>
+        <p class="phase-agents">Evaluation Criteria<br>Iteration Designer<br>Validation Gate<br>Token Budget</p>
+      </div>
+      <div class="phase-card assembly">
+        <h4>Assembly</h4>
+        <p class="phase-agents">Final Formatter</p>
+      </div>
+    </div>
+    <div class="pipeline-stat-row animate-on-scroll">
+      <div class="pipeline-stat"><span class="mono">20</span><p>Specialized agents</p></div>
+      <div class="pipeline-stat"><span class="mono">6</span><p>Named stages</p></div>
+      <div class="pipeline-stat"><span class="mono">13</span><p>Quality gates</p></div>
+      <div class="pipeline-stat"><span class="mono">9</span><p>Scoring dimensions</p></div>
+      <div class="pipeline-stat"><span class="mono">0</span><p>Data collected</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Pricing ─── -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <h2>Start free. Go unlimited.</h2>
+      <p>3 free runs every day with 8 agents and unlimited Refine chat. Pro unlocks unlimited pipeline runs, all 20 agents, and full Vault and History access.</p>
+    </div>
+    <div class="pricing-grid animate-on-scroll">
+      <div class="price-card glass">
+        <h3>Free</h3>
+        <div class="price-amount">Free</div>
+        <div class="price-period">forever</div>
+        <ul class="price-features">
+          <li><i data-lucide="check" width="16" height="16"></i> 3 pipeline runs per day</li>
+          <li><i data-lucide="check" width="16" height="16"></i> 3 starter presets</li>
+          <li><i data-lucide="check" width="16" height="16"></i> Full Prompt Pack output</li>
+          <li><i data-lucide="check" width="16" height="16"></i> Quality scoring</li>
+        </ul>
+        <a href="https://apps.apple.com/app/id6760596619" class="price-btn">Get Started</a>
+      </div>
+      <div class="price-card glass featured">
+        <h3>Pro Yearly</h3>
+        <div class="price-amount">Pro</div>
+        <div class="price-period">yearly subscription · see in-app pricing</div>
+        <ul class="price-features">
+          <li><i data-lucide="check" width="16" height="16"></i> Unlimited pipeline runs</li>
+          <li><i data-lucide="check" width="16" height="16"></i> All 20 specialized agents</li>
+          <li><i data-lucide="check" width="16" height="16"></i> All presets &amp; prompt comparisons</li>
+          <li><i data-lucide="check" width="16" height="16"></i> Export &amp; share</li>
+          <li><i data-lucide="check" width="16" height="16"></i> Full Vault &amp; history access</li>
+        </ul>
+        <a href="https://apps.apple.com/app/id6760596619" class="price-btn featured-btn">Upgrade to Pro</a>
+      </div>
+      <div class="price-card glass">
+        <h3>Lifetime</h3>
+        <div class="price-amount">Lifetime</div>
+        <div class="price-period">one-time purchase · see in-app pricing</div>
+        <ul class="price-features">
+          <li><i data-lucide="check" width="16" height="16"></i> Everything in Pro</li>
+          <li><i data-lucide="check" width="16" height="16"></i> Full prompt pipeline access</li>
+          <li><i data-lucide="check" width="16" height="16"></i> No recurring charges</li>
+          <li><i data-lucide="check" width="16" height="16"></i> Support the indie dev</li>
+        </ul>
+        <a href="https://apps.apple.com/app/id6760596619" class="price-btn">Buy Lifetime</a>
+      </div>
+    </div>
+    <div class="pricing-note animate-on-scroll">
+      <strong>Also available:</strong> Pro Monthly and the separately sold <strong>Blog Generator Starter Pack</strong>. The Blog Generator is not included with Free or Pro. Local prices and purchase terms are shown in-app before purchase.
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ ─── -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <h2>Questions & answers</h2>
+    </div>
+    <div class="faq-list animate-on-scroll">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">What is MetaPromptLab? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">MetaPromptLab turns rough ideas into structured Prompt Packs with roles, instructions, operating rules, and output criteria. Generation uses Apple Intelligence on your iPhone or iPad: 8 agents on Free, all 20 on Pro.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">What does "on-device" mean? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">Prompt generation happens on your iPhone or iPad using Apple Intelligence. Optional iCloud sync can store history across your devices. Blog research uses online sources; purchases and any sharing you choose also use network services. Local usage analytics are stored on the device.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Which devices are supported? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">MetaPromptLab is built for iPhone and iPad only. It requires iOS 26 or later on Apple Intelligence-capable iPhones, or iPadOS 26 or later on Apple Intelligence-capable iPads.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">What is a Prompt Pack? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">A Prompt Pack is the structured output containing: system prompt (persona), developer instructions, user wrapper (context framing), operating rules (priorities, do/don't), few-shot examples, output specification, and evaluation criteria. You can copy individual sections or export the entire pack as JSON.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Can I use the output with ChatGPT, Claude, or Gemini? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">Yes. The Prompt Pack output is designed to work with any AI model. Copy the system prompt into ChatGPT's custom instructions, Claude's system prompt, Gemini's context — or any other AI tool that accepts prompts.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Is the free tier limited? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">Free includes 3 daily runs with 8 agents, unlimited Refine chat, 3 starter presets, 3 Vault items, and 5 History items. Pro removes the pipeline run limit, unlocks all 20 agents, and adds all presets and full Vault/History access.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Is the Blog Generator included with Pro? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">No. The SEO Blog Generator is sold separately as the Blog Generator Starter Pack. Check the app for your storefront's current price and purchase terms.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">How do I cancel my subscription? <i data-lucide="plus" width="18" height="18"></i></button>
+        <div class="faq-answer" aria-hidden="true">Go to Settings on your iPhone → tap your name → Subscriptions → MetaPromptLab → Cancel. You'll retain access until the end of your billing period. You can also manage subscriptions from within the app.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── Footer ─── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="MetaPromptLab" width="28" height="28">
+        MetaPromptLab
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div class="footer-copy">&copy; 2026 IvanHub. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Nav scroll effect
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Mobile toggle
+const toggle = document.getElementById('navToggle');
+const links = document.getElementById('navLinks');
+toggle.addEventListener('click', () => links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+// Scroll animations
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('is-visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      i.querySelector('.faq-answer').setAttribute('aria-hidden', 'true');
+    });
+    if (!wasOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded', 'true');
+      item.querySelector('.faq-answer').setAttribute('aria-hidden', 'false');
+    }
+  });
+});
+
+// Init Lucide icons
+document.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });
+</script>
+</body>
+</html>
