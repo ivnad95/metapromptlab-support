@@ -4,15 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — MetaPromptLab</title>
-    <meta name="description" content="MetaPromptLab privacy policy. All processing is on-device. No data collection, no tracking, no accounts, no analytics.">
+    <meta name="description" content="MetaPromptLab privacy policy: on-device AI, online blog research, iCloud, purchases, local storage and privacy choices.">
     <link rel="canonical" href="https://ivnad95.github.io/metapromptlab-support/privacy">
     <meta property="og:title" content="Privacy Policy — MetaPromptLab">
-    <meta property="og:description" content="MetaPromptLab privacy policy. All processing is on-device. No data collection, no tracking, no accounts, no analytics.">
+    <meta property="og:description" content="MetaPromptLab privacy policy: on-device AI, online blog research, iCloud, purchases, local storage and privacy choices.">
     <meta property="og:url" content="https://ivnad95.github.io/metapromptlab-support/privacy">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Privacy Policy — MetaPromptLab">
-    <meta name="twitter:description" content="MetaPromptLab privacy policy. All processing is on-device. No data collection, no tracking, no accounts, no analytics.">
+    <meta name="twitter:description" content="MetaPromptLab privacy policy: on-device AI, online blog research, iCloud, purchases, local storage and privacy choices.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -510,223 +510,111 @@
             Privacy Policy
         </div>
         <h1 class="page-title">Privacy Policy</h1>
-        <p class="page-updated">Last Updated: March 16, 2026</p>
+        <p class="page-updated">Last Updated: December 31, 2026</p>
 
-        <!-- Summary Card -->
         <div class="summary-card">
             <div class="summary-label">The Short Version</div>
-            <p class="summary-text">
-                MetaPromptLab processes everything on your device using Apple Intelligence. We do not collect, store, or transmit your personal data. We do not have servers. We do not have user accounts. Your prompts and results never leave your iPhone or iPad.
-            </p>
+            <p class="summary-text">Core AI prompt generation runs on your device. Online blog research uses external search providers; if your installed version displays the research-choice screen, you can choose whether to use them before each generation. iCloud, App Store purchases and user-requested sharing may also transfer information. This policy explains those exceptions.</p>
         </div>
 
-        <!-- Section 1 -->
         <section class="legal-section">
             <div class="section-number">1</div>
-            <h2 class="section-heading">Information We Do Not Collect</h2>
+            <h2 class="section-heading">About this policy</h2>
             <div class="section-body">
-                <p>MetaPromptLab is designed from the ground up to operate without collecting personal information. We do not collect, process, or store any of the following:</p>
-                <ul>
-                    <li><strong>Personal Information</strong> &mdash; No names, email addresses, phone numbers, or physical addresses are ever requested or collected.</li>
-                    <li><strong>User Content</strong> &mdash; Your prompts, generated results, and saved items remain entirely on your device. We never see, access, or transmit them.</li>
-                    <li><strong>Device Identifiers</strong> &mdash; We do not collect IDFA, IDFV, or any hardware or software identifiers from your device.</li>
-                    <li><strong>Location Data</strong> &mdash; We do not request, access, or store your geographic location in any form, including GPS, Wi-Fi, or IP-based location.</li>
-                    <li><strong>Contacts and Calendars</strong> &mdash; We do not access your contacts, calendar, photos, or any other personal data stores on your device.</li>
-                    <li><strong>Analytics and Usage Data</strong> &mdash; We do not integrate any analytics frameworks. We do not track screen views, session duration, feature usage, or tap patterns.</li>
-                    <li><strong>Crash Reports</strong> &mdash; We do not collect crash logs, diagnostic reports, or performance telemetry. Apple may collect anonymized crash data if you have opted in to share diagnostics with app developers through your device settings.</li>
-                </ul>
-                <p>MetaPromptLab operates with <strong>no servers and no databases</strong>. There is no backend infrastructure that receives, processes, or stores any information from your device. The app is entirely self-contained.</p>
+                <p>This policy describes MetaPromptLab, the iPhone and iPad app, and distinguishes the Blog Generator's behaviour depending on whether your installed version includes a separate research-choice screen. The app is distributed through the Apple App Store. For privacy questions, contact <a href="mailto:info@hubseo.dev">info@hubseo.dev</a>.</p>
+                <p>Core prompt generation and refinement use Apple's on-device Foundation Models on supported devices. The app does not require a MetaPromptLab account. Online blog research, iCloud, purchases and user-requested sharing are separate from local AI inference and can involve network services.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 2 -->
         <section class="legal-section">
             <div class="section-number">2</div>
-            <h2 class="section-heading">On-Device Processing</h2>
+            <h2 class="section-heading">Blog creation and optional web research</h2>
             <div class="section-body">
-                <p>MetaPromptLab leverages <strong>Apple Foundation Models</strong> through the Apple Intelligence framework to power all of its AI capabilities. This means:</p>
+                <p>Earlier implementations of the Blog Generator have performed online research as part of blog generation without a separate research-choice screen. If your installed version does not offer the choice, online requests may be made when generating a blog post. Avoid including personal or confidential information in the blog topic, audience or keywords.</p>
+                <p>If your installed version displays <strong>Choose blog research</strong>, the app offers a choice before each blog generation. This feature is not yet confirmed available in the currently distributed version:</p>
                 <ul>
-                    <li>All 20 specialized agents that comprise the MetaPromptLab pipeline run entirely on your device using Apple's on-device machine learning models.</li>
-                    <li>Your input prompts are processed locally by the on-device AI model. No text is sent to any external server, cloud service, or API endpoint.</li>
-                    <li>Generated outputs, including the final MetaPromptSpec, quality scores, and agent summaries, are computed and stored locally.</li>
-                    <li>All prompt history and saved results are persisted using <strong>SwiftData</strong>, Apple's on-device data persistence framework. This data resides solely in your device's local storage.</li>
-                    <li>No network requests are made during the prompt generation process. The app functions fully offline once installed, with the exception of subscription validation.</li>
-                </ul>
-                <p>We chose on-device processing specifically to ensure that your creative work and intellectual property remain entirely under your control at all times.</p>
+                    <li><strong>Generate on-device only:</strong> the app does not make blog-research web requests. It produces the draft on your device without online research.</li>
+                    <li><strong>Generate with web research:</strong> the app sends search queries derived from your topic, intended audience, generated keywords and geographic focus of the topic to DuckDuckGo and Wikipedia (Wikimedia Foundation) to retrieve related keywords, titles and source summaries. These are searches, not a transfer of the full saved prompt history. Network information, such as IP address and request metadata, may also be visible to these services. Geographic topic focus is based on the topic content; it is not a request for GPS access.</li></ul>
+                <p>We use the returned information to inform the requested blog draft. AI generation itself runs on-device. You do not need to choose online research to use the on-device option. Do not include personal, confidential or sensitive information in searches. The choice is made again for each generation in versions with the research-choice screen.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 3 -->
         <section class="legal-section">
             <div class="section-number">3</div>
-            <h2 class="section-heading">Local Data Storage</h2>
+            <h2 class="section-heading">Online research providers</h2>
             <div class="section-body">
-                <p>The following data is stored locally on your device and is never transmitted:</p>
-
-                <h3 class="subsection-heading">(a) App Settings</h3>
-                <p>User preferences such as selected theme, onboarding completion status, and free tier usage counters are stored using <strong>UserDefaults</strong>, Apple's standard key-value storage mechanism. This data is sandboxed to the app and is not accessible by other applications.</p>
-
-                <h3 class="subsection-heading">(b) Prompt History</h3>
-                <p>Your prompt history, including input text, generated MetaPromptSpec outputs, quality scores, and agent timeline data, is stored using <strong>SwiftData</strong>. This data is stored in a local SQLite database within the app's sandboxed container. It is not synced to iCloud, shared with other apps, or transmitted over any network.</p>
-
-                <h3 class="subsection-heading">(c) File Timestamps</h3>
-                <p>The app records timestamps associated with prompt creation and modification for display and sorting purposes. This corresponds to <strong>Apple Privacy Manifest reason code C617.1</strong> (accessing file timestamps for app functionality). These timestamps are stored locally and are never transmitted.</p>
-
-                <p>You can delete all locally stored data at any time by removing the MetaPromptLab app from your device. Uninstalling the app permanently erases all associated UserDefaults, SwiftData records, and cached files.</p>
+                <p>Web research uses HTTPS requests to DuckDuckGo autocomplete, search results and instant-answer services, and to the Wikipedia API operated by the Wikimedia Foundation. These providers process requests under their own policies.</p>
+                <ul>
+                    <li><strong>DuckDuckGo:</strong> its published policy says it uses connection information temporarily and saves anonymous search queries separately from identifying information. See <a href="https://duckduckgo.com/privacy">DuckDuckGo's Privacy Policy</a>.</li>
+                    <li><strong>Wikimedia Foundation:</strong> its policy describes receiving IP addresses, requested resources and request times. Its published webrequest documentation includes API traffic and describes logging request paths and URL query parameters alongside network information, as well as deriving approximate geographic information (such as country or city) from IP addresses. The provider may use these data for operating its services, security and analytics. This does not mean MetaPromptLab accesses the device's GPS location. The provider's raw request logs and retention practices are described in its documentation and retention guidelines; the webrequest documentation generally describes deletion after 90 days, with raw logs purged earlier. See <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/en">Wikimedia Foundation's Privacy Policy</a> and <a href="https://foundation.wikimedia.org/wiki/Legal:Wikimedia_Foundation_Data_Retention_Guidelines/en">Data Retention Guidelines</a>, and <a href="https://wikitech.wikimedia.org/wiki/Data_Platform/Data_Lake/Traffic/Webrequest">Webrequest Documentation</a>.</li></ul>
+                <p>These external services may process information outside your country. We do not control their retention or deletion of data they receive. Review their policies before enabling research or using a version in which research runs automatically.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 4 -->
         <section class="legal-section">
             <div class="section-number">4</div>
-            <h2 class="section-heading">Subscriptions and Purchases</h2>
+            <h2 class="section-heading">Local storage, iCloud and sharing</h2>
             <div class="section-body">
-                <h3 class="subsection-heading">(a) What Apple StoreKit Processes</h3>
-                <p>MetaPromptLab uses Apple's native <strong>StoreKit 2</strong> framework to handle in-app purchase validation and entitlement delivery. All subscription management is handled directly by Apple on-device. No third-party subscription SDK is used.</p>
-                <ul>
-                    <li><strong>Transaction Data</strong> &mdash; Purchase receipts validated locally on-device through Apple's StoreKit framework.</li>
-                    <li><strong>Subscription Status</strong> &mdash; Whether your subscription is active, expired, or in a grace period, checked on-device.</li>
-                </ul>
-                <p>No subscription data is sent to our servers. All purchase validation happens on-device between your app and Apple's App Store.</p>
-
-                <h3 class="subsection-heading">(b) What Apple Processes</h3>
-                <p>All purchases are processed by Apple through the App Store. Apple handles all payment processing, billing, and receipt generation. Apple's handling of your purchase data is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>.</p>
-
-                <h3 class="subsection-heading">(c) What We Receive</h3>
-                <p>We do not receive any personal or financial information directly. We do not have access to your Apple ID, payment method, billing address, or transaction history. All subscription data stays on your device and with Apple.</p>
+                <p>App settings, prompt history, generated results, saved items and blog drafts are stored using local app storage such as UserDefaults, SwiftData and JSON files. In the reviewed updated implementation, iCloud Sync is enabled by default. If iCloud is available and you are signed in, supported content may be synchronised with your Apple iCloud account and made available across your devices unless you disable iCloud Sync in Settings. Behaviour may vary by installed version.</p>
+                <p>Apple operates iCloud under its own privacy practices; see <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Turning sync off or uninstalling the app does not necessarily erase copies already stored in iCloud. Manage remaining iCloud data through your Apple account and device settings.</p>
+                <p>When you explicitly export or share content, your selected destination may receive it. The destination's own privacy policy applies.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 5 -->
         <section class="legal-section">
             <div class="section-number">5</div>
-            <h2 class="section-heading">Third-Party Services</h2>
+            <h2 class="section-heading">Purchases, local usage events and diagnostics</h2>
             <div class="section-body">
-                <h3 class="subsection-heading">(a) Apple Intelligence</h3>
-                <p>MetaPromptLab uses Apple Intelligence (Apple Foundation Models) for all AI processing. Apple Intelligence runs entirely on-device. When on-device models are used, your data is not sent to Apple servers. Apple's on-device processing is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple's Privacy Policy</a>. MetaPromptLab does not use Apple's Private Cloud Compute or any cloud-based AI services.</p>
-
-                <h3 class="subsection-heading">(b) Apple StoreKit</h3>
-                <p>Apple's StoreKit 2 framework is used for subscription management and purchase validation. All processing happens on-device. No subscription data is sent to third-party servers.</p>
-
-                <p><strong>MetaPromptLab does NOT integrate any of the following:</strong></p>
-                <ul>
-                    <li>Analytics platforms (no Google Analytics, Mixpanel, Amplitude, Firebase Analytics, or similar)</li>
-                    <li>Advertising networks or ad SDKs of any kind</li>
-                    <li>Social media SDKs or login providers (no Facebook, Google, Twitter/X sign-in)</li>
-                    <li>Crash reporting services (no Crashlytics, Sentry, Bugsnag, or similar)</li>
-                    <li>Cloud-based AI services (no OpenAI, Anthropic, Google AI, or similar APIs)</li>
-                    <li>Any other third-party SDK that collects, transmits, or processes user data</li>
-                </ul>
+                <p>Apple processes App Store purchases and subscription or other entitlement information through StoreKit. We do not receive your payment-card details or Apple ID credentials. Apple handles billing and purchase-related information under its privacy policy.</p>
+                <p>The app maintains a bounded local usage-event history for its own functionality; this is stored in a local JSON file. The reviewed implementation does not send this event buffer to a developer analytics service. Apple may separately process diagnostic or crash information according to your device settings and Apple's privacy policy.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 6 -->
         <section class="legal-section">
             <div class="section-number">6</div>
-            <h2 class="section-heading">Tracking and Advertising</h2>
+            <h2 class="section-heading">Advertising, tracking and security</h2>
             <div class="section-body">
-                <p>MetaPromptLab does not track you in any way. Specifically:</p>
-                <ul>
-                    <li><strong>NSPrivacyTracking</strong> is set to <strong>NO</strong> in our Privacy Manifest, declaring that we do not engage in tracking as defined by Apple.</li>
-                    <li>We declare <strong>zero tracking domains</strong> in our Privacy Manifest because there are none to declare.</li>
-                    <li>We do not use the <strong>App Tracking Transparency (ATT)</strong> framework because we have no tracking to request permission for.</li>
-                    <li>We display <strong>no advertisements</strong> of any kind. There are no banner ads, interstitial ads, native ads, rewarded ads, or any other advertising format within the app.</li>
-                    <li>We do not participate in any ad networks, mediation platforms, or programmatic advertising exchanges.</li>
-                </ul>
+                <p>MetaPromptLab does not use an advertising identifier, advertising networks or cross-app advertising tracking in the reviewed app implementation. The app does not request device location for the blog-research feature. External web providers may receive ordinary network information as explained above.</p>
+                <p>Local app storage benefits from the protections of iOS and iPadOS, including sandboxing and device data protection. Online research requests use HTTPS. No system can guarantee absolute security. Keep your device updated and avoid including confidential or sensitive information in online research.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 7 -->
         <section class="legal-section">
             <div class="section-number">7</div>
-            <h2 class="section-heading">Data Security</h2>
+            <h2 class="section-heading">Retention, deletion and privacy rights</h2>
             <div class="section-body">
-                <p>Because MetaPromptLab does not collect or transmit data to any servers, there is no server-side data to secure, no databases to protect, and no network transmissions to encrypt.</p>
-                <p>Your data benefits from the following device-level security features provided by Apple:</p>
-                <ul>
-                    <li><strong>App Sandboxing</strong> &mdash; All data stored by MetaPromptLab is isolated within the app's sandboxed container and cannot be accessed by other apps.</li>
-                    <li><strong>Device Encryption</strong> &mdash; All data at rest on your device is protected by Apple's hardware-level encryption (Data Protection).</li>
-                    <li><strong>Secure Enclave</strong> &mdash; Biometric authentication and encryption keys are managed by the device's Secure Enclave processor.</li>
-                    <li><strong>App Store Review</strong> &mdash; MetaPromptLab is distributed exclusively through the Apple App Store and undergoes Apple's app review process.</li>
-                </ul>
-                <p>We recommend keeping your device updated to the latest version of iOS to benefit from the most current security protections.</p>
+                <p>Local content remains until you remove it using the relevant in-app controls, clear app data or uninstall the app. Synced copies and information processed by Apple or external research providers are subject to the relevant service's retention and deletion processes.</p>
+                <p>You may have rights to access, correct, erase, restrict or object to processing of personal information or to withdraw consent where applicable. Contact us at the address below for privacy enquiries. You may also contact your applicable data protection authority. For information held by Apple or external research providers, please refer to their policies and privacy request procedures. We do not claim that the app's design removes all data-protection obligations.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 8 -->
         <section class="legal-section">
             <div class="section-number">8</div>
-            <h2 class="section-heading">Children's Privacy</h2>
+            <h2 class="section-heading">Support website</h2>
             <div class="section-body">
-                <p>MetaPromptLab does not collect personal information from any user, including children under the age of 13 (or the applicable age in your jurisdiction). Because we collect no data whatsoever, we are <strong>compliant with the Children's Online Privacy Protection Act (COPPA)</strong> and similar international regulations by default.</p>
-                <p>The app does not require or request age verification because there is no data collection that would necessitate age-based restrictions. There are no social features, user accounts, chat functionality, or any mechanism through which a child could share personal information through the app.</p>
+                <p>This notice principally covers the app. Visiting the public support website is a separate online interaction. The website hosting provider and externally loaded resources such as fonts and icon scripts may receive ordinary website request information. If you contact support by email, the information you choose to include is transmitted to the listed email address. This notice does not specify a verified support-email retention period.</p>
             </div>
         </section>
         <div class="divider"></div>
 
-        <!-- Section 9 -->
         <section class="legal-section">
             <div class="section-number">9</div>
-            <h2 class="section-heading">International Users</h2>
+            <h2 class="section-heading">Changes to this policy and contact</h2>
             <div class="section-body">
-                <p>Because MetaPromptLab does not collect or transmit any personal data, there are <strong>no cross-border data transfers</strong> to disclose or regulate.</p>
-                <p><strong>For users in the European Economic Area (EEA):</strong> MetaPromptLab is compliant with the General Data Protection Regulation (GDPR) by virtue of not collecting, processing, or storing any personal data as defined under GDPR. There is no data controller or data processor relationship because no personal data processing occurs. No legal basis for processing is required because no processing takes place.</p>
-                <p><strong>For users in California:</strong> MetaPromptLab is compliant with the California Consumer Privacy Act (CCPA) and the California Privacy Rights Act (CPRA). We do not sell personal information. We do not share personal information for cross-context behavioral advertising. Because we collect no personal information, there is nothing to disclose, delete, or correct upon request.</p>
-                <p><strong>For users in all other jurisdictions:</strong> The same principle applies. Because no personal data is collected, MetaPromptLab inherently complies with data protection regulations worldwide.</p>
+                <p>We may revise the policy to reflect changes in functionality and data handling. Review the current policy and the choices presented in your installed version. Changes to this notice are not a substitute for consent where consent is required.</p>
+                <p>Email: <a href="mailto:info@hubseo.dev">info@hubseo.dev</a><br>Website: <a href="https://ivnad95.github.io/metapromptlab-support/">MetaPromptLab support</a></p>
             </div>
         </section>
-        <div class="divider"></div>
 
-        <!-- Section 10 -->
-        <section class="legal-section">
-            <div class="section-number">10</div>
-            <h2 class="section-heading">Data Retention</h2>
-            <div class="section-body">
-                <p>MetaPromptLab does not retain any data on remote servers because no data is ever collected or transmitted. There is no data retention schedule to maintain and no data deletion process to manage on our end.</p>
-                <p><strong>Local data</strong> (app settings, prompt history, and saved results) persists on your device for as long as the app is installed. This data is permanently deleted when you uninstall MetaPromptLab from your device. You may also clear specific items from your prompt history within the app's Vault feature at any time.</p>
-                <p><strong>Subscription data</strong> is managed locally on-device by Apple's StoreKit framework and retained according to Apple's data retention policies.</p>
-            </div>
-        </section>
-        <div class="divider"></div>
-
-        <!-- Section 11 -->
-        <section class="legal-section">
-            <div class="section-number">11</div>
-            <h2 class="section-heading">Changes to This Privacy Policy</h2>
-            <div class="section-body">
-                <p>We may update this Privacy Policy from time to time to reflect changes in our practices, legal requirements, or app functionality. When we make changes:</p>
-                <ul>
-                    <li>The "Last Updated" date at the top of this page will be revised.</li>
-                    <li>Material changes will be communicated through a notice within the app.</li>
-                    <li>The updated policy will be made available on our website and within the app's Settings.</li>
-                </ul>
-                <p>We encourage you to review this Privacy Policy periodically. Your continued use of MetaPromptLab after any changes constitutes your acceptance of the updated Privacy Policy.</p>
-                <p>If we ever change our data practices to collect personal information (which we do not currently anticipate), we will obtain your explicit consent before doing so and will provide a prominent notice explaining the change.</p>
-            </div>
-        </section>
-        <div class="divider"></div>
-
-        <!-- Section 12 -->
-        <section class="legal-section">
-            <div class="section-number">12</div>
-            <h2 class="section-heading">Contact Us</h2>
-            <div class="section-body">
-                <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our privacy practices, please contact us:</p>
-                <ul>
-                    <li><strong>Email:</strong> <a href="mailto:info@hubseo.dev">info@hubseo.dev</a></li>
-                    <li><strong>Website:</strong> <a href="https://ivnad95.github.io/metapromptlab-support" target="_blank" rel="noopener noreferrer">https://ivnad95.github.io/metapromptlab-support</a></li>
-                </ul>
-                <p>We will respond to all privacy-related inquiries within 30 days.</p>
-            </div>
-        </section>
     </main>
+
 
     <!-- Scroll to Top -->
     <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
