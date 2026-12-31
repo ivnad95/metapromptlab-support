@@ -514,14 +514,14 @@
 
         <div class="summary-card">
             <div class="summary-label">The Short Version</div>
-            <p class="summary-text">Core AI prompt generation runs on your device. Online blog research uses external search providers; updated versions offer a choice before each generation. iCloud, App Store purchases and user-requested sharing may also transfer information. This policy explains those exceptions.</p>
+            <p class="summary-text">Core AI prompt generation runs on your device. Online blog research uses external search providers; if your installed version displays the research-choice screen, you can choose whether to use them before each generation. iCloud, App Store purchases and user-requested sharing may also transfer information. This policy explains those exceptions.</p>
         </div>
 
         <section class="legal-section">
             <div class="section-number">1</div>
             <h2 class="section-heading">About this policy</h2>
             <div class="section-body">
-                <p>This policy describes MetaPromptLab, the iPhone and iPad app, and distinguishes the version of the Blog Generator that offers a separate research choice from earlier versions. The app is distributed through the Apple App Store. For privacy questions, contact <a href="mailto:info@hubseo.dev">info@hubseo.dev</a>.</p>
+                <p>This policy describes MetaPromptLab, the iPhone and iPad app, and distinguishes the Blog Generator's behaviour depending on whether your installed version includes a separate research-choice screen. The app is distributed through the Apple App Store. For privacy questions, contact <a href="mailto:info@hubseo.dev">info@hubseo.dev</a>.</p>
                 <p>Core prompt generation and refinement use Apple's on-device Foundation Models on supported devices. The app does not require a MetaPromptLab account. Online blog research, iCloud, purchases and user-requested sharing are separate from local AI inference and can involve network services.</p>
             </div>
         </section>
@@ -531,8 +531,8 @@
             <div class="section-number">2</div>
             <h2 class="section-heading">Blog creation and optional web research</h2>
             <div class="section-body">
-                <p>Some versions of the Blog Generator request online research as part of blog generation, without a separate research-choice screen. If you use a version that behaves this way, avoid including personal or confidential information in the blog topic, audience or keywords.</p>
-                <p>In the updated version that offers <strong>Choose blog research</strong>, you can decide for each generation:</p>
+                <p>Earlier implementations of the Blog Generator have performed online research as part of blog generation without a separate research-choice screen. If your installed version does not offer the choice, online requests may be made when generating a blog post. Avoid including personal or confidential information in the blog topic, audience or keywords.</p>
+                <p>If your installed version displays <strong>Choose blog research</strong>, the app offers a choice before each blog generation. This feature is not yet confirmed available in the currently distributed version:</p>
                 <ul>
                     <li><strong>Generate on-device only:</strong> the app does not make blog-research web requests. It produces the draft on your device without online research.</li>
                     <li><strong>Generate with web research:</strong> the app sends search queries derived from your topic, intended audience, generated keywords and geographic focus of the topic to DuckDuckGo and Wikipedia (Wikimedia Foundation) to retrieve related keywords, titles and source summaries. These are searches, not a transfer of the full saved prompt history. Network information, such as IP address and request metadata, may also be visible to these services. Geographic topic focus is based on the topic content; it is not a request for GPS access.</li></ul>
@@ -558,7 +558,7 @@
             <div class="section-number">4</div>
             <h2 class="section-heading">Local storage, iCloud and sharing</h2>
             <div class="section-body">
-                <p>App settings, prompt history, generated results, saved items and blog drafts are stored using local app storage such as UserDefaults, SwiftData and JSON files. When available and enabled, iCloud synchronisation can store supported content in your Apple iCloud account and make it available across your devices. Depending on the installed version and its settings, synchronisation may be enabled by default. In versions with an iCloud Sync setting, you can manage that setting in the app.</p>
+                <p>App settings, prompt history, generated results, saved items and blog drafts are stored using local app storage such as UserDefaults, SwiftData and JSON files. In the reviewed updated implementation, iCloud Sync is enabled by default. If iCloud is available and you are signed in, supported content may be synchronised with your Apple iCloud account and made available across your devices unless you disable iCloud Sync in Settings. Behaviour may vary by installed version.</p>
                 <p>Apple operates iCloud under its own privacy practices; see <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Turning sync off or uninstalling the app does not necessarily erase copies already stored in iCloud. Manage remaining iCloud data through your Apple account and device settings.</p>
                 <p>When you explicitly export or share content, your selected destination may receive it. The destination's own privacy policy applies.</p>
             </div>
@@ -599,7 +599,7 @@
             <div class="section-number">8</div>
             <h2 class="section-heading">Support website</h2>
             <div class="section-body">
-                <p>This notice principally covers the app. Visiting the public support website is a separate online interaction. The website hosting provider and externally loaded resources such as fonts and icon scripts may receive ordinary website request information. If you email support, we receive the information you choose to include in your message to respond to it.</p>
+                <p>This notice principally covers the app. Visiting the public support website is a separate online interaction. The website hosting provider and externally loaded resources such as fonts and icon scripts may receive ordinary website request information. If you contact support by email, the information you choose to include is transmitted to the listed email address. This notice does not specify a verified support-email retention period.</p>
             </div>
         </section>
         <div class="divider"></div>
